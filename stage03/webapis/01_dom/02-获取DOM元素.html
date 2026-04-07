@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>获取DOM元素</title>
+</head>
+
+<body>
+  <div class="box">我是一个div</div>
+  <ol>
+    <li>我是第一个孩子</li>
+    <li>我是第二个孩子</li>
+    <li>我是第三个孩子</li>
+  </ol>
+  <ul class="nav">
+    <li>新闻</li>
+    <li>体育</li>
+    <li>娱乐</li>
+  </ul>
+  <script>
+    const box = document.querySelector(".box")
+    console.log(box);
+    const li = document.querySelector("ol li:nth-child(2)")
+    console.log(li);
+    
+    const liList= document.querySelectorAll("ol li")
+    console.log(liList);
+    
+  </script>
+</body>
+
+</html>
